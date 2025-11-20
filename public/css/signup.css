@@ -1,0 +1,41 @@
+/* Signup page styles (mobile-first, match provided mockup) */
+:root{
+  --accent:#0b6cff; /* primary blue */
+  --accent-dark:#0a63d6;
+  --link:#6b21f0; /* purple-ish link like the mockup */
+  --border:#d6d6d6;
+  --text:#111;
+  --muted:#666;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;font-size:16px;background:#fff;color:var(--text);margin:0}
+
+.signup-wrap{max-width:420px;margin:20px auto;padding:28px 26px 34px;display:block}
+.signup-wrap{width:100%;max-width:360px}
+.logo{text-align:center;margin:6px 0 8px}
+.logo img{width:84px;height:84px;border-radius:999px;display:inline-block;margin:6px auto}
+.title{font-size:22px;text-align:center;margin:12px 0 18px;font-weight:600}
+
+.signup-form{display:block}
+.field{position:relative;margin-bottom:14px}
+.field input{width:100%;padding:14px 48px 14px 14px;border-radius:10px;border:1.6px solid var(--border);font-size:14px;background:#fff;color:var(--text)}
+.field input::placeholder{color: #999}
+
+.password-field .toggle{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:transparent;border:none;padding:6px;border-radius:6px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.password-field .toggle svg{display:block;width:22px;height:22px}
+
+.meta{text-align:center;font-size:13px;color:var(--muted);margin:10px 0 16px}
+.meta a{color:var(--link);text-decoration:none;font-weight:600}
+
+.submit-wrap{padding-top:6px}
+.btn-submit{width:100%;background:linear-gradient(180deg,var(--accent),var(--accent-dark));color:#fff;border:none;padding:12px 18px;border-radius:999px;font-size:18px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(11,108,255,0.18)}
+.btn-submit:active{transform:translateY(1px)}
+
+/* make things centered on narrow screens like the mockup */
+.signup-wrap{margin-top:14px}
+
+@media(min-width:768px){
+  .signup-wrap{margin-top:36px}
+}
